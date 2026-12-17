@@ -52,10 +52,10 @@
       "tarefa": "Cérebro instalado e conferido; Nathan avisado",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:50.131Z",
-      "ultimo": "2026-12-17T13:17:30.505Z",
+      "ultimo": "2026-12-17T13:18:43.112Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
-      "tamanhoKB": 857,
+      "tamanhoKB": 923,
       "estado": "ativa",
       "briefingEm": "2026-12-17T12:32:52.660Z",
       "abertaEm": "2026-12-17T12:32:50.134Z"
@@ -76,5 +76,5 @@
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T13:17:30.510Z"
+  "atualizado": "2026-12-17T13:18:43.113Z"
 }
