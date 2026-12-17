@@ -59,8 +59,22 @@
       "estado": "ativa",
       "briefingEm": "2026-12-17T12:32:52.660Z",
       "abertaEm": "2026-12-17T12:32:50.134Z"
+    },
+    {
+      "id": "01716aba-6978-4857-bf3d-f85c71a4056a",
+      "repo": "app-pcp",
+      "branch": "develop",
+      "tarefa": "develop",
+      "arquivos": [],
+      "iniciou": "2026-12-17T13:04:02.146Z",
+      "ultimo": "2026-12-17T13:04:02.147Z",
+      "compactacoes": 1,
+      "ultimaCompactacao": "2026-12-17T13:04:02.147Z",
+      "tamanhoKB": 30764,
+      "estado": "ativa",
+      "briefingEm": null
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:41:19.334Z"
+  "atualizado": "2026-12-17T13:04:02.147Z"
 }
