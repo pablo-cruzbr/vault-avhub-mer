@@ -22,15 +22,29 @@
       "tarefa": "atual",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:28.294Z",
-      "ultimo": "2026-12-17T12:32:30.122Z",
+      "ultimo": "2026-12-17T12:32:41.093Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
       "tamanhoKB": 0,
-      "estado": "ativa",
+      "estado": "encerrada",
       "briefingEm": "2026-12-17T12:32:30.122Z",
       "abertaEm": "2026-12-17T12:32:28.294Z"
+    },
+    {
+      "id": "4545b08b-5c98-47ca-85d8-4b0d86f15bbb",
+      "repo": "vault-avhub-mer",
+      "branch": "atual",
+      "tarefa": "atual",
+      "arquivos": [],
+      "iniciou": "2026-12-17T12:32:41.216Z",
+      "ultimo": "2026-12-17T12:32:41.218Z",
+      "compactacoes": 0,
+      "ultimaCompactacao": null,
+      "tamanhoKB": 0,
+      "estado": "encerrada",
+      "briefingEm": null
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:32:30.122Z"
+  "atualizado": "2026-12-17T12:32:41.218Z"
 }
