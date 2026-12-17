@@ -14,8 +14,23 @@
       "tamanhoKB": 0,
       "estado": "encerrada",
       "briefingEm": null
+    },
+    {
+      "id": "5a8cbe33-e79a-46b2-b453-ba6b54ce936e",
+      "repo": "vault-avhub-mer",
+      "branch": "atual",
+      "tarefa": "atual",
+      "arquivos": [],
+      "iniciou": "2026-12-17T12:32:28.294Z",
+      "ultimo": "2026-12-17T12:32:28.294Z",
+      "compactacoes": 0,
+      "ultimaCompactacao": null,
+      "tamanhoKB": 0,
+      "estado": "ativa",
+      "briefingEm": null,
+      "abertaEm": "2026-12-17T12:32:28.294Z"
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:31:41.856Z"
+  "atualizado": "2026-12-17T12:32:28.294Z"
 }
