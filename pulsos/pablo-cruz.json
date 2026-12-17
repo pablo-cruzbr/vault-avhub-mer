@@ -34,10 +34,10 @@
       "id": "4545b08b-5c98-47ca-85d8-4b0d86f15bbb",
       "repo": "vault-avhub-mer",
       "branch": "atual",
-      "tarefa": "atual",
+      "tarefa": "Sessão iniciada e cérebro instalado (hooks e MCP); aguardando a tarefa",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:41.216Z",
-      "ultimo": "2026-12-17T12:32:54.761Z",
+      "ultimo": "2026-12-17T12:33:12.118Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
       "tamanhoKB": 766,
@@ -62,5 +62,5 @@
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:32:54.761Z"
+  "atualizado": "2026-12-17T12:33:12.118Z"
 }
