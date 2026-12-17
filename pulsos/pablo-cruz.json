@@ -37,12 +37,13 @@
       "tarefa": "atual",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:41.216Z",
-      "ultimo": "2026-12-17T12:32:41.218Z",
+      "ultimo": "2026-12-17T12:32:52.982Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
-      "tamanhoKB": 0,
-      "estado": "encerrada",
-      "briefingEm": null
+      "tamanhoKB": 766,
+      "estado": "ativa",
+      "briefingEm": null,
+      "abertaEm": "2026-12-17T12:32:52.981Z"
     },
     {
       "id": "e628e32b-389f-4709-95a2-ab4882f2f73e",
@@ -51,15 +52,15 @@
       "tarefa": "atual",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:50.131Z",
-      "ultimo": "2026-12-17T12:32:50.134Z",
+      "ultimo": "2026-12-17T12:32:52.660Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
       "tamanhoKB": 0,
       "estado": "ativa",
-      "briefingEm": null,
+      "briefingEm": "2026-12-17T12:32:52.660Z",
       "abertaEm": "2026-12-17T12:32:50.134Z"
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:32:50.134Z"
+  "atualizado": "2026-12-17T12:32:52.982Z"
 }
