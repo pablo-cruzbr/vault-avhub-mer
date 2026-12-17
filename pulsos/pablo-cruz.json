@@ -37,12 +37,12 @@
       "tarefa": "atual",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:41.216Z",
-      "ultimo": "2026-12-17T12:32:52.982Z",
+      "ultimo": "2026-12-17T12:32:54.761Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
       "tamanhoKB": 766,
       "estado": "ativa",
-      "briefingEm": null,
+      "briefingEm": "2026-12-17T12:32:54.761Z",
       "abertaEm": "2026-12-17T12:32:52.981Z"
     },
     {
@@ -62,5 +62,5 @@
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:32:52.982Z"
+  "atualizado": "2026-12-17T12:32:54.761Z"
 }
