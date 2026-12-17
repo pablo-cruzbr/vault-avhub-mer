@@ -49,18 +49,18 @@
       "id": "e628e32b-389f-4709-95a2-ab4882f2f73e",
       "repo": "vault-avhub-mer",
       "branch": "atual",
-      "tarefa": "atual",
+      "tarefa": "Cérebro instalado e conferido; Nathan avisado",
       "arquivos": [],
       "iniciou": "2026-12-17T12:32:50.131Z",
-      "ultimo": "2026-12-17T12:40:00.293Z",
+      "ultimo": "2026-12-17T12:40:31.392Z",
       "compactacoes": 0,
       "ultimaCompactacao": null,
-      "tamanhoKB": 552,
+      "tamanhoKB": 724,
       "estado": "ativa",
       "briefingEm": "2026-12-17T12:32:52.660Z",
       "abertaEm": "2026-12-17T12:32:50.134Z"
     }
   ],
   "maquina": "AcosSP114",
-  "atualizado": "2026-12-17T12:40:00.294Z"
+  "atualizado": "2026-12-17T12:40:31.392Z"
 }
